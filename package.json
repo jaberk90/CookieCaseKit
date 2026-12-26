@@ -193,7 +193,7 @@
     "express-rate-limit": "^8.7.0",
     "imapflow": "^2.1.2",
     "mailparser": "^3.12.4",
-    "nodemailer": "^10.2.1"
+    "nodemailer": "^11.1.0"
   },
   "devDependencies": {
     "@aws-sdk/client-dynamodb": "^3.1142.0",
